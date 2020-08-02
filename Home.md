@@ -8,7 +8,7 @@ The highest record for collecting golden eggs in each wave per tide and event co
 The highest record on the shift which supplied only grizzco weapons.
 クマサン印のブキしか支給されないシフトでの最高記録
 
-## All random Rotation Record(AR)
+## All random rotation Record(AR)
 The highest record on the shift which supplied only random weapons.
 全てランダムブキでの最高記録
 
