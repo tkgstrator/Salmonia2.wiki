@@ -3,7 +3,7 @@
 ```swift
 Slider(value: $threshold,
     n: 100 ... 200,
-    tep: 1,
+    step: 1,
     onEditingChanged: { pressed in
     },
     minimumValueLabel: Text("0"),
